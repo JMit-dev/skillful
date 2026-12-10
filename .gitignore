@@ -1,0 +1,46 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+dev-dist/
+build/
+
+# env files
+.env
+.env.local
+.env.*.local
+
+# private notes (never commit)
+BUILD_BRIEF.md
+
+# reference screenshots and browser tool output
+screenshots/
+.playwright-mcp/
+
+# playwright
+test-results/
+playwright-report/
+playwright/.cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# debug
+npm-debug.log*
+
+# typescript
+*.tsbuildinfo
+
+# claude local settings
+.claude/settings.local.json
+
+# impeccable local config
+.impeccable/config.local.json
