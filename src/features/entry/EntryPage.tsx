@@ -23,6 +23,7 @@ import {
 import { diaryStore } from '@/shared/utils/diaryStore';
 import { DayFooter } from './components/DayFooter';
 import { DayStrip } from './components/DayStrip';
+import { PrivacyNote } from './components/PrivacyNote';
 import { RatingGuide } from './components/RatingGuide';
 import { SkillChips } from './components/SkillChips';
 
@@ -87,6 +88,7 @@ export function EntryPage() {
         </h1>
       </header>
 
+      {settings.seenIntro ? null : <PrivacyNote />}
       <DayStrip week={week} selected={date} />
       <RatingGuide />
 

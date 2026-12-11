@@ -85,6 +85,8 @@ export const SettingsSchema = z.object({
   hiddenSkills: z.array(SkillIdSchema).default([]),
   /** Printed on the card only. */
   name: z.string().max(80).default(''),
+  /** The first-visit privacy note was dismissed. */
+  seenIntro: z.boolean().default(false),
 });
 export type Settings = z.infer<typeof SettingsSchema>;
 
