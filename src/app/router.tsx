@@ -1,6 +1,7 @@
 import { createBrowserRouter, type RouteObject } from 'react-router';
 import { PrintPage } from '@/features/backup';
 import { EntryPage } from '@/features/entry';
+import { SkillsPage } from '@/features/skills';
 import { AppShell } from './AppShell';
 import { NotFound } from './NotFound';
 import { WeekRoute } from './WeekRoute';
@@ -14,6 +15,7 @@ export const routes: RouteObject[] = [
       { path: 'day/:date', Component: EntryPage },
       { path: 'week', Component: WeekRoute },
       { path: 'week/:start', Component: WeekRoute },
+      { path: 'skills', Component: SkillsPage },
       { path: '*', Component: NotFound },
     ],
   },
