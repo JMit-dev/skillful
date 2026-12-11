@@ -75,6 +75,10 @@ export default tseslint.config(
   {
     files: ['*.config.ts', 'e2e/**/*.ts'],
     languageOptions: { globals: globals.node },
+    rules: {
+      // Playwright fixtures receive a `use` callback; it isn't React's use().
+      'react-hooks/rules-of-hooks': 'off',
+    },
   },
   prettierConfig,
 );
