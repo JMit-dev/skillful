@@ -36,7 +36,7 @@ export function SkillChips({ skills, selected, onToggle }: SkillChipsProps) {
                     onClick={() => onToggle(skill.id)}
                     title={skill.hint}
                     className={cn(
-                      'inline-flex min-h-11 items-center gap-1.5 rounded-full px-3.5 text-left text-[0.95rem] font-semibold transition-[background-color,color,transform] duration-150 active:scale-95',
+                      'settle inline-flex min-h-11 items-center gap-1.5 rounded-full px-3.5 text-left text-[0.95rem] font-semibold transition-[background-color,color,transform] duration-150 active:scale-95',
                       on
                         ? 'bg-accent text-accent-ink'
                         : 'bg-sunken text-ink hover:bg-sunken-hover',

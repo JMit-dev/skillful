@@ -128,7 +128,7 @@ export function AppShell() {
 
       <nav
         aria-label="Main"
-        className="fixed inset-x-0 bottom-0 z-20 border-t border-line bg-surface/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md sm:hidden"
+        className="fixed inset-x-0 bottom-0 z-20 rounded-t-3xl bg-surface pb-[env(safe-area-inset-bottom)] shadow-[0_-4px_20px_rgb(31_35_48/0.08)] sm:hidden dark:shadow-[0_-4px_20px_rgb(0_0_0/0.35)]"
       >
         <ul className="mx-auto grid h-16 max-w-md grid-cols-4">
           {NAV_ITEMS.map((item) => (

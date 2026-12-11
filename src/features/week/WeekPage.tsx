@@ -76,12 +76,9 @@ export function WeekPage({ renderActions }: WeekPageProps) {
         >
           <Icon name="chevronLeft" />
         </Link>
-        <div className="text-center">
-          <p className="text-sm font-semibold text-muted">Week of</p>
-          <h1 className="text-2xl font-extrabold tabular-nums">
-            {formatWeekRange(start)}
-          </h1>
-        </div>
+        <h1 className="text-center text-2xl font-extrabold tabular-nums">
+          Week of {formatWeekRange(start)}
+        </h1>
         <Link
           to={`/week/${addDays(start, 7)}`}
           aria-label="Next week"

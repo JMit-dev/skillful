@@ -18,7 +18,7 @@ describe('App', () => {
   it('opens on today’s card', () => {
     renderAt('/');
     expect(
-      screen.getByRole('heading', { level: 1, name: 'How was today?' }),
+      screen.getByRole('heading', { level: 1, name: /^How was \w+day\?$/ }),
     ).toBeInTheDocument();
   });
 

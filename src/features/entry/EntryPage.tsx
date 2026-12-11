@@ -25,16 +25,52 @@ import { DayFooter } from './components/DayFooter';
 import { DayStrip } from './components/DayStrip';
 import { PrivacyNote } from './components/PrivacyNote';
 import { RatingGuide } from './components/RatingGuide';
+import { SectionNav } from './components/SectionNav';
 import { SkillChips } from './components/SkillChips';
 
 /** Cards on the day form, in paper-card order. Meds and sleep share one card. */
-const SECTIONS: { id: string; title: string; groups: FieldGroup[] }[] = [
-  { id: 'urges', title: FIELD_GROUP_LABELS.urges, groups: ['urges'] },
-  { id: 'actions', title: FIELD_GROUP_LABELS.actions, groups: ['actions'] },
-  { id: 'drugs', title: FIELD_GROUP_LABELS.drugs, groups: ['drugs'] },
-  { id: 'meds', title: 'Medication and sleep', groups: ['meds', 'sleep'] },
-  { id: 'emotions', title: FIELD_GROUP_LABELS.emotions, groups: ['emotions'] },
-  { id: 'skills', title: FIELD_GROUP_LABELS.skills, groups: ['skills'] },
+const SECTIONS: {
+  id: string;
+  title: string;
+  short: string;
+  groups: FieldGroup[];
+}[] = [
+  {
+    id: 'urges',
+    title: FIELD_GROUP_LABELS.urges,
+    short: 'Urges',
+    groups: ['urges'],
+  },
+  {
+    id: 'actions',
+    title: FIELD_GROUP_LABELS.actions,
+    short: 'Actions',
+    groups: ['actions'],
+  },
+  {
+    id: 'drugs',
+    title: FIELD_GROUP_LABELS.drugs,
+    short: 'Alcohol & drugs',
+    groups: ['drugs'],
+  },
+  {
+    id: 'meds',
+    title: 'Medication and sleep',
+    short: 'Meds & sleep',
+    groups: ['meds', 'sleep'],
+  },
+  {
+    id: 'emotions',
+    title: FIELD_GROUP_LABELS.emotions,
+    short: 'Emotions',
+    groups: ['emotions'],
+  },
+  {
+    id: 'skills',
+    title: FIELD_GROUP_LABELS.skills,
+    short: 'Skills',
+    groups: ['skills'],
+  },
 ];
 
 function useSelectedDate(): string {
@@ -65,6 +101,23 @@ export function EntryPage() {
     update({ skills: next });
   };
 
+  const shownSections = SECTIONS.filter(
+    (section) =>
+      fields.some((f) => section.groups.includes(f.group)) ||
+      (section.id === 'skills' && skills.length > 0),
+  );
+  const sectionLinks = shownSections.map((section) => ({
+    id: section.id,
+    label: section.short,
+    done:
+      fields.some(
+        (f) =>
+          section.groups.includes(f.group) &&
+          day?.[f.id as keyof DayEntry] !== undefined,
+      ) ||
+      (section.id === 'skills' && (day?.skills?.length ?? 0) > 0),
+  }));
+
   const contextKey = `${start}-${dayKey}`;
   const renderField = (field: FieldDef) => (
     <FieldEditor
@@ -80,17 +133,19 @@ export function EntryPage() {
   return (
     <>
       <header className="mb-4">
-        <p className="text-sm font-semibold text-muted">
-          {isToday ? 'Today' : formatDate(date, true)}
-        </p>
         <h1 className="text-[1.75rem] leading-tight font-extrabold">
-          How was {isToday ? 'today' : DAY_NAMES[dayKey].long}?
+          How was {DAY_NAMES[dayKey].long}?
         </h1>
+        <p className="text-muted">
+          {isToday ? 'Today, ' : ''}
+          {formatDate(date, true)}
+        </p>
       </header>
 
       {settings.seenIntro ? null : <PrivacyNote />}
       <DayStrip week={week} selected={date} />
       <RatingGuide />
+      <SectionNav sections={sectionLinks} />
 
       <div className="space-y-4">
         {SECTIONS.map((section) => {

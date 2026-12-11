@@ -10,7 +10,7 @@ export function applyTheme(theme: Theme) {
   const root = document.documentElement;
   root.classList.toggle('dark', dark);
   const meta = document.querySelector('meta[name="theme-color"]');
-  meta?.setAttribute('content', dark ? '#12131a' : '#f6f6fa');
+  meta?.setAttribute('content', dark ? '#181b26' : '#f6f6fa');
 }
 
 /** Keep <html class="dark"> in sync with the setting and the phone's theme. */

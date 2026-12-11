@@ -64,7 +64,7 @@ export function ChoiceGroup<T extends string | number>({
               aria-label={choice.ariaLabel}
               onClick={() => onChange(selected ? undefined : choice.value)}
               className={cn(
-                'flex items-center justify-center rounded-full px-2 font-extrabold tabular-nums transition-[background-color,color,transform] duration-150 active:scale-95',
+                'settle flex items-center justify-center rounded-full px-2 font-extrabold tabular-nums transition-[background-color,color,transform] duration-150 active:scale-95',
                 size === 'lg' ? 'min-h-12 text-lg' : 'min-h-11 text-base',
                 selected
                   ? 'bg-accent text-accent-ink'
