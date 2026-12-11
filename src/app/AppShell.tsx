@@ -1,4 +1,11 @@
-import { Link, NavLink, Outlet, useLocation } from 'react-router';
+import { useEffect } from 'react';
+import {
+  Link,
+  NavLink,
+  Outlet,
+  ScrollRestoration,
+  useLocation,
+} from 'react-router';
 import { Icon, type IconName } from '@/shared/components/ui/Icon';
 import { useSettings } from '@/shared/hooks/useDiary';
 import { useTheme } from '@/shared/hooks/useTheme';
@@ -18,9 +25,13 @@ const isTodayPath = (pathname: string) =>
 
 export function AppShell() {
   const settings = useSettings();
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
   const onToday = isTodayPath(pathname);
   useTheme(settings.theme);
+
+  useEffect(() => {
+    if (hash) document.getElementById(hash.slice(1))?.scrollIntoView();
+  }, [pathname, hash]);
 
   return (
     <div className="min-h-dvh pb-[calc(5.5rem+env(safe-area-inset-bottom))] sm:pb-10">
@@ -87,6 +98,7 @@ export function AppShell() {
         </div>
       </header>
 
+      <ScrollRestoration />
       <main id="main" className="mx-auto max-w-2xl px-4 pt-5">
         <Outlet />
         <footer className="mt-10 border-t border-line pt-5 pb-4 text-sm text-muted">
