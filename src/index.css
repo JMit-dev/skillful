@@ -40,6 +40,7 @@
   --accent-ink: #ffffff;
   --accent-soft: #ece9fe;
   --accent-text: #5543de;
+  --chart: #6450f0;
   --crisis: #b9452a;
   --crisis-soft: #fdf0eb;
   --danger: #b42335;
@@ -62,6 +63,7 @@
   --accent-ink: #15131f;
   --accent-soft: #2b2850;
   --accent-text: #b4aaff;
+  --chart: #8f81fb;
   --crisis: #ff9f84;
   --crisis-soft: #3a231e;
   --danger: #ff8b98;
@@ -84,6 +86,7 @@
   --color-accent-ink: var(--accent-ink);
   --color-accent-soft: var(--accent-soft);
   --color-accent-text: var(--accent-text);
+  --color-chart: var(--chart);
   --color-crisis: var(--crisis);
   --color-crisis-soft: var(--crisis-soft);
   --color-danger: var(--danger);
