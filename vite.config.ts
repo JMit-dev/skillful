@@ -5,6 +5,8 @@ import { VitePWA } from 'vite-plugin-pwa';
 import { configDefaults, defineConfig } from 'vitest/config';
 
 export default defineConfig({
+  // GitHub Pages serves the app from /<repo>/; the deploy workflow sets this.
+  base: process.env.BASE_PATH ?? '/',
   plugins: [
     react(),
     tailwindcss(),
@@ -16,8 +18,6 @@ export default defineConfig({
         short_name: 'Skillful',
         description:
           'A private DBT diary card. Everything stays on your device.',
-        start_url: '/',
-        scope: '/',
         display: 'standalone',
         orientation: 'portrait',
         background_color: '#f6f6fa',
@@ -35,7 +35,6 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
-        navigateFallback: '/index.html',
       },
     }),
   ],
