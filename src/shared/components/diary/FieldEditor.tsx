@@ -42,15 +42,30 @@ const crisisLine = (
 const inputClass =
   'min-h-12 w-full rounded-2xl border border-line bg-sunken px-4 text-base text-ink placeholder:text-muted/80 transition-[border-color,background-color] duration-150 focus:border-accent focus:bg-surface focus-visible:outline-none focus-visible:ring-3 focus-visible:ring-accent/30';
 
+/** Spoken prefix so "Self-harm" the urge and "Self-harm" the action differ. */
+const SPOKEN_PREFIX: Partial<Record<FieldDef['group'], string>> = {
+  urges: 'Urge: ',
+  actions: 'Action: ',
+};
+
 /** The editor for one diary field, used by the day form and the week grid. */
 export function FieldEditor({
   field,
-  label,
+  label: text,
   day,
   onChange,
   contextKey,
 }: FieldEditorProps) {
-  const text = useDebouncedCallback((value: string) =>
+  const prefix = SPOKEN_PREFIX[field.group];
+  const label = prefix ? (
+    <>
+      <span className="sr-only">{prefix}</span>
+      {text}
+    </>
+  ) : (
+    text
+  );
+  const saveText = useDebouncedCallback((value: string) =>
     onChange({ [field.id]: value.trim() === '' ? undefined : value }),
   );
   const value = day?.[field.id as keyof DayEntry];
@@ -89,7 +104,7 @@ export function FieldEditor({
       const checked = value === true;
       return (
         <label className="flex min-h-12 cursor-pointer items-center justify-between gap-3 rounded-2xl bg-sunken px-4 font-bold hover:bg-sunken-hover">
-          <span>{label}</span>
+          <span>{text}</span>
           <input
             type="checkbox"
             className="size-6 accent-[var(--accent)]"
@@ -104,7 +119,7 @@ export function FieldEditor({
     case 'time':
       return (
         <label className="block">
-          <span className="mb-1.5 block font-bold">{label}</span>
+          <span className="mb-1.5 block font-bold">{text}</span>
           <input
             key={contextKey}
             type="time"
@@ -120,7 +135,7 @@ export function FieldEditor({
     case 'text':
       return (
         <label className="block">
-          <span className="mb-1.5 block font-bold">{label}</span>
+          <span className="mb-1.5 block font-bold">{text}</span>
           <input
             key={contextKey}
             type="text"
@@ -129,8 +144,8 @@ export function FieldEditor({
             maxLength={200}
             placeholder="e.g. none, or 2 beers…"
             defaultValue={(value as string | undefined) ?? ''}
-            onChange={(e) => text.run(e.target.value)}
-            onBlur={text.flush}
+            onChange={(e) => saveText.run(e.target.value)}
+            onBlur={saveText.flush}
             className={inputClass}
           />
         </label>
