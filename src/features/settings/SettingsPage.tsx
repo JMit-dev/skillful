@@ -168,7 +168,7 @@ export function SettingsPage({
                 space.
               </p>
               <Button
-                className="mt-2 min-h-10 text-sm"
+                className="mt-2 min-h-11 text-sm"
                 onClick={() => void request()}
               >
                 Ask the browser to keep it

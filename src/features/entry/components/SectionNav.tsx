@@ -18,7 +18,13 @@ export function SectionNav({ sections }: { sections: SectionLink[] }) {
               onClick={(event) => {
                 event.preventDefault();
                 const target = document.getElementById(s.id);
-                target?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                const reduce = window.matchMedia?.(
+                  '(prefers-reduced-motion: reduce)',
+                ).matches;
+                target?.scrollIntoView({
+                  behavior: reduce ? 'auto' : 'smooth',
+                  block: 'start',
+                });
                 target
                   ?.querySelector<HTMLElement>('button, input')
                   ?.focus({ preventScroll: true });

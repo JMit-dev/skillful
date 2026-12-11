@@ -68,7 +68,7 @@ function SegmentedLinks<T extends string | number>({
           aria-pressed={o.id === value}
           onClick={() => onChange(o.id)}
           className={cn(
-            'min-h-10 flex-1 rounded-full px-3 text-sm font-bold whitespace-nowrap transition-colors duration-150',
+            'min-h-11 flex-1 rounded-full px-3 text-sm font-bold whitespace-nowrap transition-colors duration-150',
             o.id === value
               ? 'bg-surface text-ink shadow-card'
               : 'text-muted hover:text-ink',
