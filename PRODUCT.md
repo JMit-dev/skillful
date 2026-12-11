@@ -49,6 +49,18 @@ Private by construction. Everything lives on the person's own device, with no lo
 
 **Features:** daily entry, week grid with tappable cells, searchable skills reference, history and trends, JSON export and import (including the group site's format), printable week, optional local PIN (a privacy screen, not encryption), settings (which fields and skills show, light/dark, clear all data), offline PWA.
 
+**Parity requirement:** Skillful must do everything the group's phone diary card does, and more. Its full feature list:
+
+- Day tabs Mon–Sun with a mark on filled days, and previous/next week arrows
+- Every card field, with the "how to rate" 0–5 legend; tapping a rating again clears it
+- Autosave on every tap, with a "last saved" time
+- Custom urges and actions (2 of each) added to every day
+- Whole-week view: a day-field grid plus a skills-practiced grid
+- Weekly section and an automatic "how often you filled this out" count
+- Print or save as PDF; save a copy (JSON); restore a copy; clear this week
+- Privacy notice and "keep it from getting lost" tips (add to home screen, no private windows, iPhone storage eviction)
+- 988 crisis line next to SI and in the footer
+
 **Constraints:** data stays in localStorage only. Weeks run Monday to Sunday, as on the card. Custom urge and action names are stored per week so renaming one never rewrites past weeks.
 
 ## Brand Commitments
@@ -58,6 +70,8 @@ Private by construction. Everything lives on the person's own device, with no lo
 - Honest about privacy: say plainly where data lives and what the PIN does and doesn't protect.
 - Crisis line stays visible: "call or text 988, or call 911" next to the SI rating and in a fixed spot in the app.
 - No program or hospital name, logo, or branding. Skillful is independent of the group's provider.
+- Look: the familiar tracker-app standard, chosen on purpose (December 2026). Clean rounded cards, one soft accent colour, bottom tab bar, played straight with no novelty. The craft bar is Daylio, Bearable, and Apple Health / Fitness.
+- Avoid: cutesy wellness-app touches (mascots, emoji, confetti, streak pressure), techy dashboards, and an unstyled-form plainness.
 
 ## Evidence on Hand
 
