@@ -46,13 +46,21 @@ Before the first end-to-end run, install the browser once with `npx playwright i
 
 A pre-commit hook (Husky + lint-staged) lints and formats staged files, typechecks, and runs the unit tests.
 
+## Continuous integration
+
+`.github/workflows/ci.yml` runs on every push to `master` and on every pull request:
+
+- **Checks**: Prettier, ESLint, TypeScript, the Vitest unit tests, and a production build.
+- **End-to-end**: the Playwright suite on the phone and desktop profiles, including the accessibility checks. If it fails, the traces are saved as a downloadable artifact for 7 days.
+- **Deploy**: on `master` only, once both jobs pass, it builds for GitHub Pages and publishes.
+
 ## Deploying
 
 `npm run build` produces a static site in `dist/` that any static host can serve.
 
 ### GitHub Pages
 
-The workflow in `.github/workflows/deploy.yml` lints, tests, builds and publishes the site on every push to `master`.
+The CI workflow publishes the site on every push to `master`, but only after every check and end-to-end test passes.
 
 1. Push the repo to GitHub.
 2. In the repo, open **Settings → Pages** and set **Source** to **GitHub Actions**.
