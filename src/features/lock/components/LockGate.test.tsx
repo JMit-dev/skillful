@@ -29,7 +29,10 @@ describe('LockGate', () => {
     for (const d of '1111')
       await user.click(screen.getByRole('button', { name: d }));
     await user.click(screen.getByRole('button', { name: 'Unlock' }));
-    expect(await screen.findByRole('alert')).toHaveTextContent('didn’t match');
+    expect(await screen.findByText(/didn’t match/)).toHaveAttribute(
+      'role',
+      'alert',
+    );
 
     for (const d of '2468')
       await user.click(screen.getByRole('button', { name: d }));
