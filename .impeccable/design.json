@@ -1,0 +1,868 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T00:58:16.384Z",
+  "title": "Design System: Skillful",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Cool Ground",
+        "canonical": "#f6f6fa",
+        "cssVar": "--ground",
+        "theme": "light (:root)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#262628",
+          "#454548",
+          "#666669",
+          "#89898c",
+          "#adadb1",
+          "#d1d1d3",
+          "#eeeef0"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Card White",
+        "canonical": "#ffffff",
+        "cssVar": "--surface",
+        "theme": "light (:root)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262626",
+          "#454545",
+          "#666666",
+          "#898989",
+          "#aeaeae",
+          "#d1d1d1",
+          "#eeeeee"
+        ]
+      },
+      "sunken": {
+        "role": "neutral",
+        "displayName": "Sunken",
+        "canonical": "#f0eff8",
+        "cssVar": "--sunken",
+        "theme": "light (:root)",
+        "tonalRamp": [
+          "#0b0b0d",
+          "#26262b",
+          "#45444b",
+          "#66656d",
+          "#898890",
+          "#aeadb5",
+          "#d1d0d7",
+          "#eeeef2"
+        ]
+      },
+      "sunken-hover": {
+        "role": "neutral",
+        "displayName": "Sunken Hover",
+        "canonical": "#e6e4f5",
+        "cssVar": "--sunken-hover",
+        "theme": "light (:root)",
+        "tonalRamp": [
+          "#0b0a0f",
+          "#26252e",
+          "#454351",
+          "#666473",
+          "#898796",
+          "#aeacbc",
+          "#d1cfdc",
+          "#eeedf5"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#e3e2ee",
+        "cssVar": "--line",
+        "theme": "light (:root)",
+        "tonalRamp": [
+          "#0b0b0e",
+          "#26262c",
+          "#45444d",
+          "#66656f",
+          "#898893",
+          "#adacb8",
+          "#d0d0d9",
+          "#eeeef3"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#1f2330",
+        "cssVar": "--ink",
+        "theme": "light (:root)",
+        "tonalRamp": [
+          "#090b10",
+          "#232630",
+          "#404553",
+          "#616675",
+          "#838999",
+          "#a8adbe",
+          "#ccd1de",
+          "#ebeef6"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "canonical": "#5d6174",
+        "cssVar": "--muted",
+        "theme": "light (:root)",
+        "tonalRamp": [
+          "#090b11",
+          "#232632",
+          "#404456",
+          "#616578",
+          "#84889c",
+          "#a8adc2",
+          "#ccd0e1",
+          "#eceef8"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Choice Violet",
+        "canonical": "#6450f0",
+        "cssVar": "--accent",
+        "theme": "light (:root)",
+        "tonalRamp": [
+          "#0a0031",
+          "#230072",
+          "#3f08b8",
+          "#5a42e2",
+          "#7971fe",
+          "#a0a3fe",
+          "#c9ccfe",
+          "#ebedfe"
+        ]
+      },
+      "accent-hover": {
+        "role": "primary",
+        "displayName": "Choice Violet Hover",
+        "canonical": "#5541e0",
+        "cssVar": "--accent-hover",
+        "theme": "light (:root)",
+        "tonalRamp": [
+          "#090032",
+          "#210073",
+          "#3c0cb9",
+          "#5743e2",
+          "#7673fe",
+          "#9ea4ff",
+          "#c7cdfe",
+          "#ebedfe"
+        ]
+      },
+      "accent-ink": {
+        "role": "primary",
+        "displayName": "On Violet",
+        "canonical": "#ffffff",
+        "cssVar": "--accent-ink",
+        "theme": "light (:root)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262626",
+          "#454545",
+          "#666666",
+          "#898989",
+          "#aeaeae",
+          "#d1d1d1",
+          "#eeeeee"
+        ]
+      },
+      "accent-soft": {
+        "role": "primary",
+        "displayName": "Violet Wash",
+        "canonical": "#ece9fe",
+        "cssVar": "--accent-soft",
+        "theme": "light (:root)",
+        "tonalRamp": [
+          "#0b0a10",
+          "#272530",
+          "#454253",
+          "#666375",
+          "#898699",
+          "#aeabbf",
+          "#d1cfde",
+          "#eeedf7"
+        ]
+      },
+      "accent-text": {
+        "role": "primary",
+        "displayName": "Violet Text",
+        "canonical": "#5543de",
+        "cssVar": "--accent-text",
+        "theme": "light (:root)",
+        "tonalRamp": [
+          "#090032",
+          "#210072",
+          "#3c11b7",
+          "#5645e0",
+          "#7673fe",
+          "#9ea4fe",
+          "#c7cdff",
+          "#ebedfe"
+        ]
+      },
+      "chart": {
+        "role": "primary",
+        "displayName": "Chart Violet",
+        "canonical": "#6450f0",
+        "cssVar": "--chart",
+        "theme": "light (:root)",
+        "tonalRamp": [
+          "#0a0031",
+          "#230072",
+          "#3f08b8",
+          "#5a42e2",
+          "#7971fe",
+          "#a0a3fe",
+          "#c9ccfe",
+          "#ebedfe"
+        ]
+      },
+      "crisis": {
+        "role": "tertiary",
+        "displayName": "Crisis Coral",
+        "canonical": "#b9452a",
+        "cssVar": "--crisis",
+        "theme": "light (:root)",
+        "tonalRamp": [
+          "#200000",
+          "#4c0a00",
+          "#7f1a00",
+          "#ad3a1e",
+          "#d66044",
+          "#ff876a",
+          "#ffc0b0",
+          "#fee9e4"
+        ]
+      },
+      "crisis-soft": {
+        "role": "tertiary",
+        "displayName": "Coral Wash",
+        "canonical": "#fdf0eb",
+        "cssVar": "--crisis-soft",
+        "theme": "light (:root)",
+        "tonalRamp": [
+          "#0e0a09",
+          "#2c2522",
+          "#4d423e",
+          "#6e635f",
+          "#928682",
+          "#b7aba6",
+          "#d8cfcb",
+          "#f3edeb"
+        ]
+      },
+      "danger": {
+        "role": "status",
+        "displayName": "Danger",
+        "canonical": "#b42335",
+        "cssVar": "--danger",
+        "theme": "light (:root)",
+        "tonalRamp": [
+          "#200002",
+          "#4f000d",
+          "#85001d",
+          "#b62637",
+          "#e15159",
+          "#fe8485",
+          "#febebc",
+          "#ffe8e7"
+        ]
+      },
+      "danger-soft": {
+        "role": "status",
+        "displayName": "Danger Wash",
+        "canonical": "#fdecee",
+        "cssVar": "--danger-soft",
+        "theme": "light (:root)",
+        "tonalRamp": [
+          "#0e0a0a",
+          "#2d2425",
+          "#4e4143",
+          "#706264",
+          "#948587",
+          "#b9a9ab",
+          "#dacdcf",
+          "#f4eced"
+        ]
+      },
+      "ok": {
+        "role": "status",
+        "displayName": "Done Green",
+        "canonical": "#1f7a55",
+        "cssVar": "--ok",
+        "theme": "light (:root)",
+        "tonalRamp": [
+          "#001006",
+          "#002f1d",
+          "#005336",
+          "#1c7853",
+          "#479c75",
+          "#6ec299",
+          "#a4e1c1",
+          "#d4f9e5"
+        ]
+      },
+      "ground-dark": {
+        "role": "neutral",
+        "displayName": "Cool Ground (dark)",
+        "canonical": "#181b26",
+        "cssVar": "--ground",
+        "theme": "dark (.dark)",
+        "tonalRamp": [
+          "#0a0b0f",
+          "#24262f",
+          "#414451",
+          "#626673",
+          "#848997",
+          "#a9adbc",
+          "#cdd1dc",
+          "#eceef5"
+        ]
+      },
+      "surface-dark": {
+        "role": "neutral",
+        "displayName": "Card White (dark)",
+        "canonical": "#222634",
+        "cssVar": "--surface",
+        "theme": "dark (.dark)",
+        "tonalRamp": [
+          "#090b10",
+          "#232630",
+          "#404454",
+          "#606576",
+          "#83899a",
+          "#a8adbf",
+          "#ccd0df",
+          "#ebeef7"
+        ]
+      },
+      "sunken-dark": {
+        "role": "neutral",
+        "displayName": "Sunken (dark)",
+        "canonical": "#2d3243",
+        "cssVar": "--sunken",
+        "theme": "dark (.dark)",
+        "tonalRamp": [
+          "#090b11",
+          "#222632",
+          "#3f4456",
+          "#5f6578",
+          "#82889d",
+          "#a7adc2",
+          "#cbd0e1",
+          "#ebeef8"
+        ]
+      },
+      "sunken-hover-dark": {
+        "role": "neutral",
+        "displayName": "Sunken Hover (dark)",
+        "canonical": "#363c4f",
+        "cssVar": "--sunken-hover",
+        "theme": "dark (.dark)",
+        "tonalRamp": [
+          "#090b12",
+          "#222633",
+          "#3e4458",
+          "#5f657a",
+          "#81889e",
+          "#a6adc4",
+          "#cbd1e2",
+          "#eaeef9"
+        ]
+      },
+      "line-dark": {
+        "role": "neutral",
+        "displayName": "Hairline (dark)",
+        "canonical": "#363b4d",
+        "cssVar": "--line",
+        "theme": "dark (.dark)",
+        "tonalRamp": [
+          "#090b11",
+          "#222632",
+          "#3f4457",
+          "#606579",
+          "#82889d",
+          "#a7adc3",
+          "#cbd0e1",
+          "#ebeef9"
+        ]
+      },
+      "ink-dark": {
+        "role": "neutral",
+        "displayName": "Ink (dark)",
+        "canonical": "#eceef6",
+        "cssVar": "--ink",
+        "theme": "dark (.dark)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#25262b",
+          "#43454b",
+          "#64666d",
+          "#878990",
+          "#acadb5",
+          "#cfd1d6",
+          "#edeef2"
+        ]
+      },
+      "muted-dark": {
+        "role": "neutral",
+        "displayName": "Muted (dark)",
+        "canonical": "#a5a9bb",
+        "cssVar": "--muted",
+        "theme": "dark (.dark)",
+        "tonalRamp": [
+          "#0a0b10",
+          "#242630",
+          "#414453",
+          "#626576",
+          "#848899",
+          "#a9adbf",
+          "#cdd0de",
+          "#eceef7"
+        ]
+      },
+      "accent-dark": {
+        "role": "primary",
+        "displayName": "Choice Violet (dark)",
+        "canonical": "#9c8fff",
+        "cssVar": "--accent",
+        "theme": "dark (.dark)",
+        "tonalRamp": [
+          "#0b0327",
+          "#26145c",
+          "#442d94",
+          "#6351bb",
+          "#8576e4",
+          "#a8a0fe",
+          "#cdcbff",
+          "#edecfe"
+        ]
+      },
+      "accent-hover-dark": {
+        "role": "primary",
+        "displayName": "Choice Violet Hover (dark)",
+        "canonical": "#b0a5ff",
+        "cssVar": "--accent-hover",
+        "theme": "dark (.dark)",
+        "tonalRamp": [
+          "#0b0521",
+          "#271a51",
+          "#453484",
+          "#6557aa",
+          "#877bd1",
+          "#aba0fa",
+          "#cecafe",
+          "#edecfe"
+        ]
+      },
+      "accent-ink-dark": {
+        "role": "primary",
+        "displayName": "On Violet (dark)",
+        "canonical": "#15131f",
+        "cssVar": "--accent-ink",
+        "theme": "dark (.dark)",
+        "tonalRamp": [
+          "#0b0a0f",
+          "#26252f",
+          "#454351",
+          "#666473",
+          "#898797",
+          "#aeacbc",
+          "#d1cfdc",
+          "#eeedf5"
+        ]
+      },
+      "accent-soft-dark": {
+        "role": "primary",
+        "displayName": "Violet Wash (dark)",
+        "canonical": "#2b2850",
+        "cssVar": "--accent-soft",
+        "theme": "dark (.dark)",
+        "tonalRamp": [
+          "#0a0918",
+          "#24223f",
+          "#413f69",
+          "#61608d",
+          "#8483b3",
+          "#a8a8da",
+          "#cccdf3",
+          "#ecedfe"
+        ]
+      },
+      "accent-text-dark": {
+        "role": "primary",
+        "displayName": "Violet Text (dark)",
+        "canonical": "#b4aaff",
+        "cssVar": "--accent-text",
+        "theme": "dark (.dark)",
+        "tonalRamp": [
+          "#0b0620",
+          "#261c4f",
+          "#453680",
+          "#6558a6",
+          "#877ccd",
+          "#aba1f5",
+          "#cecafe",
+          "#edecfe"
+        ]
+      },
+      "chart-dark": {
+        "role": "primary",
+        "displayName": "Chart Violet (dark)",
+        "canonical": "#8f81fb",
+        "cssVar": "--chart",
+        "theme": "dark (.dark)",
+        "tonalRamp": [
+          "#0b022a",
+          "#261062",
+          "#43289c",
+          "#624ec4",
+          "#8374ec",
+          "#a7a0fe",
+          "#cccbff",
+          "#ececff"
+        ]
+      },
+      "crisis-dark": {
+        "role": "tertiary",
+        "displayName": "Crisis Coral (dark)",
+        "canonical": "#ff9f84",
+        "cssVar": "--crisis",
+        "theme": "dark (.dark)",
+        "tonalRamp": [
+          "#1d0200",
+          "#490f00",
+          "#78250b",
+          "#9f4830",
+          "#c76c53",
+          "#f09177",
+          "#ffc0ae",
+          "#fee9e3"
+        ]
+      },
+      "crisis-soft-dark": {
+        "role": "tertiary",
+        "displayName": "Coral Wash (dark)",
+        "canonical": "#3a231e",
+        "cssVar": "--crisis-soft",
+        "theme": "dark (.dark)",
+        "tonalRamp": [
+          "#110907",
+          "#33221e",
+          "#573e38",
+          "#7a5f59",
+          "#9e827b",
+          "#c4a69f",
+          "#e2cbc6",
+          "#f9ebe7"
+        ]
+      },
+      "danger-dark": {
+        "role": "status",
+        "displayName": "Danger (dark)",
+        "canonical": "#ff8b98",
+        "cssVar": "--danger",
+        "theme": "dark (.dark)",
+        "tonalRamp": [
+          "#1f0004",
+          "#4d0216",
+          "#7f132e",
+          "#a73c4d",
+          "#cf616f",
+          "#f98693",
+          "#febdc2",
+          "#fee9ea"
+        ]
+      },
+      "danger-soft-dark": {
+        "role": "status",
+        "displayName": "Danger Wash (dark)",
+        "canonical": "#3b1f25",
+        "cssVar": "--danger-soft",
+        "theme": "dark (.dark)",
+        "tonalRamp": [
+          "#12080a",
+          "#342024",
+          "#5a3b41",
+          "#7d5c62",
+          "#a27e85",
+          "#c8a3a9",
+          "#e5c8cd",
+          "#fbe9ec"
+        ]
+      },
+      "ok-dark": {
+        "role": "status",
+        "displayName": "Done Green (dark)",
+        "canonical": "#6fd3a4",
+        "cssVar": "--ok",
+        "theme": "dark (.dark)",
+        "tonalRamp": [
+          "#001007",
+          "#002f1d",
+          "#025336",
+          "#057952",
+          "#369f73",
+          "#61c597",
+          "#9ce3bf",
+          "#d0fae4"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "The Skillful name in the header (1.25rem) and lock screen (1.5rem)."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "The Today question, \"How was Thursday?\"."
+      },
+      "headline-sm": {
+        "displayName": "Headline Small",
+        "purpose": "Page titles on Week, Not Found and the lock screen."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card and sheet titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, hints and footer."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field labels, rating legends and button text."
+      },
+      "label-sm": {
+        "displayName": "Label Small",
+        "purpose": "Chips, filters, segmented controls, the 988 chip."
+      },
+      "group-label": {
+        "displayName": "Group Label",
+        "purpose": "Uppercase muted heading of a group of rows (week-grid column groups, Settings legends, skill modules); 0.75-0.875rem."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Tabular figures for ratings, dates, grid cells and the PIN pad (1.5rem there)."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Tab-bar labels, day-chip weekday and chart tooltips."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card",
+        "value": "0 1px 2px rgb(31 35 48 / 0.04), 0 4px 14px rgb(31 35 48 / 0.06)",
+        "dark": "0 1px 2px rgb(0 0 0 / 0.3), 0 6px 18px rgb(0 0 0 / 0.25)",
+        "purpose": "The one ambient shadow: cards, day chips, filter chips, selected segment, sheets, tooltips."
+      },
+      {
+        "name": "tab-bar",
+        "value": "0 -4px 20px rgb(31 35 48 / 0.08)",
+        "dark": "0 -4px 20px rgb(0 0 0 / 0.35)",
+        "purpose": "Upward shadow on the phone bottom tab bar only."
+      },
+      {
+        "name": "scrim",
+        "value": "rgb(0 0 0 / 0.4)",
+        "purpose": "Sheet backdrop."
+      }
+    ],
+    "focus": {
+      "outline": "3px solid var(--accent)",
+      "outlineOffset": "2px",
+      "fieldRing": "0 0 0 3px color-mix(in srgb, var(--accent) 30%, transparent)"
+    },
+    "motion": [
+      {
+        "name": "duration-color",
+        "value": "150ms",
+        "purpose": "Every colour, background, border and filter transition."
+      },
+      {
+        "name": "press-scale",
+        "value": "scale(0.98) buttons / scale(0.95) pills and PIN keys",
+        "purpose": "Active-state press feedback."
+      },
+      {
+        "name": "settle",
+        "value": "220ms cubic-bezier(0.16, 1, 0.3, 1); keyframes scale 0.9 -> 1.04 (60%) -> 1",
+        "purpose": "The one authored moment: a choice pill becoming selected ([aria-pressed=true].settle)."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation-duration and transition-duration 0.01ms !important; scroll-behavior auto",
+        "purpose": "Applied globally under prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "xs",
+        "value": "360px",
+        "purpose": "Week-grid row labels grow from 0.75rem to 0.875rem."
+      },
+      {
+        "name": "sm",
+        "value": "640px",
+        "purpose": "Tab bar becomes header nav; bottom sheet becomes centred dialog; card padding 20px."
+      }
+    ],
+    "layout": {
+      "container": "42rem",
+      "sheetMax": "28rem",
+      "gutter": "16px",
+      "headerHeight": "56px",
+      "tabBarHeight": "64px + safe-area",
+      "print": "landscape, 8mm margins, 8.5px card"
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one primary action in a view (Save, Set PIN, Done).",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Save</button>",
+      "css": ":host, .ds-root { --ground:#f6f6fa; --surface:#ffffff; --sunken:#f0eff8; --sunken-hover:#e6e4f5; --line:#e3e2ee; --ink:#1f2330; --muted:#5d6174; --accent:#6450f0; --accent-hover:#5541e0; --accent-ink:#ffffff; --accent-soft:#ece9fe; --accent-text:#5543de; --chart:#6450f0; --crisis:#b9452a; --crisis-soft:#fdf0eb; --danger:#b42335; --danger-soft:#fdecee; --ok:#1f7a55; --shadow:0 1px 2px rgb(31 35 48 / 0.04), 0 4px 14px rgb(31 35 48 / 0.06); } .ds-btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:44px; padding:0 20px; border:none; border-radius:9999px; font-family: 'Nunito', ui-rounded, system-ui, sans-serif; font-size:1rem; font-weight:700; cursor:pointer; transition: background-color 150ms, filter 150ms, transform 150ms; } .ds-btn-primary { background: var(--accent); color: var(--accent-ink); } .ds-btn-primary:hover { background: var(--accent-hover); } .ds-btn-primary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; } .ds-btn-primary:active { transform: scale(0.98); }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Default button for every non-primary action.",
+      "html": "<button class=\"ds-btn ds-btn-secondary\">Save a copy</button>",
+      "css": ":host, .ds-root { --ground:#f6f6fa; --surface:#ffffff; --sunken:#f0eff8; --sunken-hover:#e6e4f5; --line:#e3e2ee; --ink:#1f2330; --muted:#5d6174; --accent:#6450f0; --accent-hover:#5541e0; --accent-ink:#ffffff; --accent-soft:#ece9fe; --accent-text:#5543de; --chart:#6450f0; --crisis:#b9452a; --crisis-soft:#fdf0eb; --danger:#b42335; --danger-soft:#fdecee; --ok:#1f7a55; --shadow:0 1px 2px rgb(31 35 48 / 0.04), 0 4px 14px rgb(31 35 48 / 0.06); } .ds-btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:44px; padding:0 20px; border:none; border-radius:9999px; font-family: 'Nunito', ui-rounded, system-ui, sans-serif; font-size:1rem; font-weight:700; cursor:pointer; transition: background-color 150ms, filter 150ms, transform 150ms; } .ds-btn-secondary { background: var(--sunken); color: var(--ink); } .ds-btn-secondary:hover { background: var(--sunken-hover); } .ds-btn-secondary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; } .ds-btn-secondary:active { transform: scale(0.98); }"
+    },
+    {
+      "name": "Danger Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Destructive actions only: clear week, clear all data, remove PIN.",
+      "html": "<button class=\"ds-btn ds-btn-danger\">Clear this week</button>",
+      "css": ":host, .ds-root { --ground:#f6f6fa; --surface:#ffffff; --sunken:#f0eff8; --sunken-hover:#e6e4f5; --line:#e3e2ee; --ink:#1f2330; --muted:#5d6174; --accent:#6450f0; --accent-hover:#5541e0; --accent-ink:#ffffff; --accent-soft:#ece9fe; --accent-text:#5543de; --chart:#6450f0; --crisis:#b9452a; --crisis-soft:#fdf0eb; --danger:#b42335; --danger-soft:#fdecee; --ok:#1f7a55; --shadow:0 1px 2px rgb(31 35 48 / 0.04), 0 4px 14px rgb(31 35 48 / 0.06); } .ds-btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:44px; padding:0 20px; border:none; border-radius:9999px; font-family: 'Nunito', ui-rounded, system-ui, sans-serif; font-size:1rem; font-weight:700; cursor:pointer; transition: background-color 150ms, filter 150ms, transform 150ms; } .ds-btn-danger { background: var(--danger-soft); color: var(--danger); } .ds-btn-danger:hover { filter: brightness(0.95); } .ds-btn-danger:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; } .ds-btn-danger:active { transform: scale(0.98); }"
+    },
+    {
+      "name": "Rating Pills",
+      "kind": "chip",
+      "refersTo": "choice-pill",
+      "description": "A 0-5 rating row; tapping the selected pill again clears it.",
+      "html": "<fieldset class=\"ds-group\"><legend class=\"ds-legend\"><span>Sadness</span><span class=\"ds-meaning\">Rather strong</span></legend><div class=\"ds-pills\"><button class=\"ds-pill\" aria-pressed=\"false\">0</button><button class=\"ds-pill\" aria-pressed=\"false\">1</button><button class=\"ds-pill\" aria-pressed=\"false\">2</button><button class=\"ds-pill\" aria-pressed=\"true\">3</button><button class=\"ds-pill\" aria-pressed=\"false\">4</button><button class=\"ds-pill\" aria-pressed=\"false\">5</button></div></fieldset>",
+      "css": ":host, .ds-root { --ground:#f6f6fa; --surface:#ffffff; --sunken:#f0eff8; --sunken-hover:#e6e4f5; --line:#e3e2ee; --ink:#1f2330; --muted:#5d6174; --accent:#6450f0; --accent-hover:#5541e0; --accent-ink:#ffffff; --accent-soft:#ece9fe; --accent-text:#5543de; --chart:#6450f0; --crisis:#b9452a; --crisis-soft:#fdf0eb; --danger:#b42335; --danger-soft:#fdecee; --ok:#1f7a55; --shadow:0 1px 2px rgb(31 35 48 / 0.04), 0 4px 14px rgb(31 35 48 / 0.06); } .ds-group { border:0; margin:0; padding:0; min-width:0; font-family: 'Nunito', ui-rounded, system-ui, sans-serif; color: var(--ink); } .ds-legend { display:flex; justify-content:space-between; width:100%; padding:0; margin-bottom:8px; font-weight:700; } .ds-meaning { font-size:0.875rem; font-weight:600; color: var(--accent-text); } .ds-pills { display:grid; grid-template-columns: repeat(6, minmax(0,1fr)); gap:6px; } .ds-pill { min-height:44px; border:none; border-radius:9999px; background: var(--sunken); color: var(--ink); font-family: 'Nunito', ui-rounded, system-ui, sans-serif; font-size:1rem; font-weight:800; font-variant-numeric: tabular-nums; cursor:pointer; transition: background-color 150ms, color 150ms, transform 150ms; } .ds-pill:hover { background: var(--sunken-hover); } .ds-pill[aria-pressed=\"true\"] { background: var(--accent); color: var(--accent-ink); animation: ds-settle 220ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-pill:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; } .ds-pill:active { transform: scale(0.95); } @keyframes ds-settle { 0% { transform: scale(0.9); } 60% { transform: scale(1.04); } 100% { transform: scale(1); } } @media (prefers-reduced-motion: reduce) { .ds-pill { animation: none !important; transition: none; } }"
+    },
+    {
+      "name": "Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "The white rounded section that holds each group of fields.",
+      "html": "<section class=\"ds-card\"><h2 class=\"ds-card-title\">Highest urge to</h2><p class=\"ds-card-desc\">0 is not at all, 5 is extremely strong.</p><p class=\"ds-card-body\">Card content</p></section>",
+      "css": ":host, .ds-root { --ground:#f6f6fa; --surface:#ffffff; --sunken:#f0eff8; --sunken-hover:#e6e4f5; --line:#e3e2ee; --ink:#1f2330; --muted:#5d6174; --accent:#6450f0; --accent-hover:#5541e0; --accent-ink:#ffffff; --accent-soft:#ece9fe; --accent-text:#5543de; --chart:#6450f0; --crisis:#b9452a; --crisis-soft:#fdf0eb; --danger:#b42335; --danger-soft:#fdecee; --ok:#1f7a55; --shadow:0 1px 2px rgb(31 35 48 / 0.04), 0 4px 14px rgb(31 35 48 / 0.06); } .ds-card { background: var(--surface); color: var(--ink); border-radius: 1.25rem; padding: 16px; box-shadow: var(--shadow); font-family: 'Nunito', ui-rounded, system-ui, sans-serif; } .ds-card-title { margin:0; font-size:1.125rem; font-weight:800; line-height:1.25; } .ds-card-desc { margin:2px 0 12px; font-size:0.875rem; color: var(--muted); } .ds-card-body { margin:0; line-height:1.5; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "A labelled sunken well for free text such as amount and type.",
+      "html": "<div class=\"ds-field\"><label class=\"ds-label\" for=\"ds-amt\">Amount and type</label><input class=\"ds-input\" id=\"ds-amt\" placeholder=\"e.g. 2 beers\"><p class=\"ds-hint\">Only you can see this.</p></div>",
+      "css": ":host, .ds-root { --ground:#f6f6fa; --surface:#ffffff; --sunken:#f0eff8; --sunken-hover:#e6e4f5; --line:#e3e2ee; --ink:#1f2330; --muted:#5d6174; --accent:#6450f0; --accent-hover:#5541e0; --accent-ink:#ffffff; --accent-soft:#ece9fe; --accent-text:#5543de; --chart:#6450f0; --crisis:#b9452a; --crisis-soft:#fdf0eb; --danger:#b42335; --danger-soft:#fdecee; --ok:#1f7a55; --shadow:0 1px 2px rgb(31 35 48 / 0.04), 0 4px 14px rgb(31 35 48 / 0.06); } .ds-field { font-family: 'Nunito', ui-rounded, system-ui, sans-serif; color: var(--ink); } .ds-label { display:block; margin-bottom:6px; font-weight:700; } .ds-input { box-sizing:border-box; width:100%; min-height:48px; padding:0 16px; border:1px solid var(--line); border-radius:1rem; background: var(--sunken); color: var(--ink); font-family: 'Nunito', ui-rounded, system-ui, sans-serif; font-size:1rem; caret-color: var(--accent); transition: border-color 150ms, background-color 150ms; } .ds-input::placeholder { color: var(--muted); opacity:0.8; } .ds-input:hover { border-color: rgb(93 97 116 / 0.4); } .ds-input:focus { border-color: var(--accent); background: var(--surface); } .ds-input:focus-visible { outline:none; box-shadow: 0 0 0 3px rgb(100 80 240 / 0.3); } .ds-hint { margin:4px 0 0; font-size:0.875rem; color: var(--muted); }"
+    },
+    {
+      "name": "Bottom Tab Bar",
+      "kind": "nav",
+      "refersTo": "tab-bar",
+      "description": "Phone navigation: Today, Week, Skills, History.",
+      "html": "<nav class=\"ds-tabs\" aria-label=\"Main\"><a class=\"ds-tab\" aria-current=\"page\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15.5\" rx=\"3\"/><path d=\"M3.5 10h17M8 3v4M16 3v4\"/></svg>Today</a><a class=\"ds-tab\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"4.5\" width=\"17\" height=\"15\" rx=\"3\"/><path d=\"M3.5 9.5h17M3.5 14.5h17M9.2 9.5v10M14.8 9.5v10\"/></svg>Week</a><a class=\"ds-tab\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 6.5c-1.8-1.4-4.6-2-8-1.8v13c3.4-.2 6.2.4 8 1.8 1.8-1.4 4.6-2 8-1.8v-13c-3.4-.2-6.2.4-8 1.8Z\"/><path d=\"M12 6.5v13\"/></svg>Skills</a><a class=\"ds-tab\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 19.5h16\"/><path d=\"m4.5 15 4.5-5 4 3.5 6.5-7.5\"/></svg>History</a></nav>",
+      "css": ":host, .ds-root { --ground:#f6f6fa; --surface:#ffffff; --sunken:#f0eff8; --sunken-hover:#e6e4f5; --line:#e3e2ee; --ink:#1f2330; --muted:#5d6174; --accent:#6450f0; --accent-hover:#5541e0; --accent-ink:#ffffff; --accent-soft:#ece9fe; --accent-text:#5543de; --chart:#6450f0; --crisis:#b9452a; --crisis-soft:#fdf0eb; --danger:#b42335; --danger-soft:#fdecee; --ok:#1f7a55; --shadow:0 1px 2px rgb(31 35 48 / 0.04), 0 4px 14px rgb(31 35 48 / 0.06); } .ds-tabs { display:grid; grid-template-columns: repeat(4, 1fr); height:64px; background: var(--surface); border-radius: 1.5rem 1.5rem 0 0; box-shadow: 0 -4px 20px rgb(31 35 48 / 0.08); font-family: 'Nunito', ui-rounded, system-ui, sans-serif; } .ds-tab { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; font-size:0.75rem; font-weight:700; color: var(--muted); text-decoration:none; transition: color 150ms; } .ds-tab:hover { color: var(--ink); } .ds-tab[aria-current=\"page\"] { color: var(--accent-text); } .ds-tab:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius:0.5rem; }"
+    },
+    {
+      "name": "Day Strip",
+      "kind": "nav",
+      "refersTo": "day-chip",
+      "description": "Seven day chips for the week; a dot marks filled days, the selected day fills violet.",
+      "html": "<ul class=\"ds-days\"><li><a class=\"ds-day\" href=\"#\"><span>Mon</span><b>8</b><i class=\"ds-dot ds-filled\"></i></a></li><li><a class=\"ds-day\" href=\"#\"><span>Tue</span><b>9</b><i class=\"ds-dot ds-filled\"></i></a></li><li><a class=\"ds-day\" href=\"#\"><span>Wed</span><b>10</b><i class=\"ds-dot\"></i></a></li><li><a class=\"ds-day\" aria-current=\"date\" href=\"#\"><span>Thu</span><b>11</b><i class=\"ds-dot ds-filled\"></i></a></li><li><a class=\"ds-day\" href=\"#\"><span>Fri</span><b>12</b><i class=\"ds-dot\"></i></a></li><li><a class=\"ds-day\" href=\"#\"><span>Sat</span><b>13</b><i class=\"ds-dot\"></i></a></li><li><a class=\"ds-day\" href=\"#\"><span>Sun</span><b>14</b><i class=\"ds-dot\"></i></a></li></ul>",
+      "css": ":host, .ds-root { --ground:#f6f6fa; --surface:#ffffff; --sunken:#f0eff8; --sunken-hover:#e6e4f5; --line:#e3e2ee; --ink:#1f2330; --muted:#5d6174; --accent:#6450f0; --accent-hover:#5541e0; --accent-ink:#ffffff; --accent-soft:#ece9fe; --accent-text:#5543de; --chart:#6450f0; --crisis:#b9452a; --crisis-soft:#fdf0eb; --danger:#b42335; --danger-soft:#fdecee; --ok:#1f7a55; --shadow:0 1px 2px rgb(31 35 48 / 0.04), 0 4px 14px rgb(31 35 48 / 0.06); } .ds-days { display:grid; grid-template-columns: repeat(7, 1fr); gap:6px; list-style:none; margin:0; padding:0; font-family: 'Nunito', ui-rounded, system-ui, sans-serif; } .ds-day { position:relative; display:flex; flex-direction:column; align-items:center; justify-content:center; height:64px; border-radius:1rem; background: var(--surface); color: var(--muted); box-shadow: var(--shadow); font-size:0.75rem; font-weight:600; text-decoration:none; transition: background-color 150ms; } .ds-day b { font-size:1.125rem; font-weight:800; color: var(--ink); font-variant-numeric: tabular-nums; } .ds-day:hover { background: var(--sunken); } .ds-day[aria-current=\"date\"] { background: var(--accent); color: var(--accent-ink); } .ds-day[aria-current=\"date\"] b { color: var(--accent-ink); } .ds-dot { position:absolute; bottom:6px; width:6px; height:6px; border-radius:9999px; } .ds-dot.ds-filled { background: var(--accent); } .ds-day[aria-current=\"date\"] .ds-dot.ds-filled { background: var(--accent-ink); } .ds-day:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }"
+    },
+    {
+      "name": "Crisis Chip",
+      "kind": "custom",
+      "refersTo": "crisis-chip",
+      "description": "The always-visible 988 link in the header; coral is reserved for it.",
+      "html": "<a class=\"ds-crisis\" href=\"tel:988\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2\"/></svg>988</a>",
+      "css": ":host, .ds-root { --ground:#f6f6fa; --surface:#ffffff; --sunken:#f0eff8; --sunken-hover:#e6e4f5; --line:#e3e2ee; --ink:#1f2330; --muted:#5d6174; --accent:#6450f0; --accent-hover:#5541e0; --accent-ink:#ffffff; --accent-soft:#ece9fe; --accent-text:#5543de; --chart:#6450f0; --crisis:#b9452a; --crisis-soft:#fdf0eb; --danger:#b42335; --danger-soft:#fdecee; --ok:#1f7a55; --shadow:0 1px 2px rgb(31 35 48 / 0.04), 0 4px 14px rgb(31 35 48 / 0.06); } .ds-crisis { display:inline-flex; align-items:center; gap:6px; min-height:44px; padding:0 14px; border-radius:9999px; background: var(--crisis-soft); color: var(--crisis); font-family: 'Nunito', ui-rounded, system-ui, sans-serif; font-size:0.875rem; font-weight:700; text-decoration:none; } .ds-crisis:hover { filter: brightness(0.97); } .ds-crisis:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }"
+    },
+    {
+      "name": "Week Grid Cell",
+      "kind": "custom",
+      "refersTo": "week-cell",
+      "description": "Tappable day-by-field cells, at least 24px wide and 44px tall, tinted violet by value.",
+      "html": "<div class=\"ds-row\"><span class=\"ds-rowlabel\">Sadness</span><button class=\"ds-cell\">0</button><button class=\"ds-cell\" style=\"background-color: color-mix(in oklab, var(--accent) 22%, var(--sunken))\">2</button><button class=\"ds-cell\" style=\"background-color: color-mix(in oklab, var(--accent) 44%, var(--sunken))\">4</button><button class=\"ds-cell\"></button><button class=\"ds-cell\" style=\"background-color: color-mix(in oklab, var(--accent) 11%, var(--sunken))\">1</button><button class=\"ds-cell\" style=\"background-color: color-mix(in oklab, var(--accent) 33%, var(--sunken))\">3</button><button class=\"ds-cell\"></button></div>",
+      "css": ":host, .ds-root { --ground:#f6f6fa; --surface:#ffffff; --sunken:#f0eff8; --sunken-hover:#e6e4f5; --line:#e3e2ee; --ink:#1f2330; --muted:#5d6174; --accent:#6450f0; --accent-hover:#5541e0; --accent-ink:#ffffff; --accent-soft:#ece9fe; --accent-text:#5543de; --chart:#6450f0; --crisis:#b9452a; --crisis-soft:#fdf0eb; --danger:#b42335; --danger-soft:#fdecee; --ok:#1f7a55; --shadow:0 1px 2px rgb(31 35 48 / 0.04), 0 4px 14px rgb(31 35 48 / 0.06); } .ds-row { display:grid; grid-template-columns: 4.5rem repeat(7, minmax(24px, 1fr)); gap:3px; align-items:center; font-family: 'Nunito', ui-rounded, system-ui, sans-serif; color: var(--ink); } .ds-rowlabel { font-size:0.875rem; font-weight:600; } .ds-cell { display:grid; place-items:center; height:44px; min-width:24px; border:none; border-radius:0.5rem; background: var(--sunken); color: var(--ink); font-family: 'Nunito', ui-rounded, system-ui, sans-serif; font-size:0.875rem; font-weight:800; font-variant-numeric: tabular-nums; cursor:pointer; transition: filter 150ms; } .ds-cell:hover { filter: brightness(0.95); } .ds-cell:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Pocket Diary Card",
+    "overview": "Skillful plays the tracker-app standard straight, on purpose. The paper diary card is the content; the craft bar is Daylio, Bearable and Apple Health. A cool off-white ground holds white rounded cards with a soft, low shadow; everything the person touches is a pill or a rounded chip; one soft violet says \"this is the one you chose.\" Nothing is decorative, nothing is novel, and nothing grades the person. The calm comes from familiarity: it should feel like an app they already know how to use, at night, tired, one-handed.\n\nThe system refuses three things the category drifts toward: the clinical form (grey boxes, red headers, one long undivided scroll), wellness-app cuteness (mascots, emoji, confetti, streaks), and the techy dashboard. Colour is quiet so that the two colours with jobs, the violet of a choice and the coral of the crisis line, are never confused with anything else.\n\nDark theme is a first-class twin, not an inversion: a deep blue-grey ground, surfaces that rise by getting lighter, and the same violet lifted for contrast.\n\nMotion is quiet and quick. Colour, background and border changes transition over 150ms; press feedback scales buttons to 98% and pills to 95%. The single authored moment is **settle**: when a choice pill becomes selected it scales 0.9, 1.04, 1 over 220ms on `cubic-bezier(0.16, 1, 0.3, 1)`. Under `prefers-reduced-motion: reduce`, every animation and transition collapses to 0.01ms and CSS smooth scrolling is turned off.",
+    "keyCharacteristics": [
+      "White rounded cards (20px) on a cool off-white ground, one soft ambient shadow.",
+      "Pills everywhere a finger lands, at least 44px tall.",
+      "One violet accent for choice, current place and primary action.",
+      "A calm coral reserved for the 988 / 911 crisis line.",
+      "Nunito for everything; tabular figures for every number.",
+      "One authored motion moment: a chosen answer settles into place."
+    ],
+    "rules": [
+      {
+        "name": "The One Violet Rule",
+        "body": "Violet means \"chosen, current, or recorded\": a selected pill, the selected day, the active tab, the primary action, a filled-day dot, and the week grid's intensity wash. It never decorates a heading, border, icon or background panel.",
+        "section": "colors"
+      },
+      {
+        "name": "The Coral Is Only For Help Rule",
+        "body": "Crisis Coral appears only on the 988 / 911 crisis line. No warning, error, high rating or empty day ever borrows it; errors use Danger.",
+        "section": "colors"
+      },
+      {
+        "name": "The No Grading Rule",
+        "body": "No red, amber or green is ever mapped to a rating, an urge or a skill count. High numbers look like more violet, not like a problem.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Rule",
+        "body": "Every number a person compares (ratings, dates, counts, times) sets in tabular figures so columns line up like the paper card.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Shadow Rule",
+        "body": "There is one card shadow and it is soft and ambient. No hard offset shadows, no coloured glows, no stacked elevations.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep every tap target at least 44px tall; the only width exception is week-grid cells (at least 24px wide, 44px tall) so seven days fit on a phone.",
+      "**Do** let a second tap on a selected choice clear it, in every ChoiceGroup.",
+      "**Do** build sheets and dialogs on native `<dialog>` with `showModal()`, Escape and backdrop-click close.",
+      "**Do** use Choice Violet (#6450f0 / #9c8fff) only for what is chosen, current or recorded, and for the one primary action.",
+      "**Do** keep the 988 crisis line visible in the header and next to the suicidal-thoughts rating, in Crisis Coral (#b9452a / #ff9f84).",
+      "**Do** set every compared number in tabular figures.",
+      "**Do** define every colour as a semantic token with both a light and a dark value."
+    ],
+    "donts": [
+      "**Don't** use Crisis Coral for errors, warnings, high ratings or anything other than the crisis line.",
+      "**Don't** map ratings, urges or skill counts to red, amber or green; the app records, it never grades.",
+      "**Don't** add a second accent hue, gradients, coloured glows or hard offset shadows.",
+      "**Don't** add mascots, emoji, confetti, streak counters or celebratory motion.",
+      "**Don't** put a small uppercase line above a headline; group labels head groups of rows and nothing else.",
+      "**Don't** add motion beyond 150ms colour transitions, press scale and the 220ms settle.",
+      "**Don't** use system or display faces alongside Nunito."
+    ]
+  }
+}
