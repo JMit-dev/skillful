@@ -79,7 +79,7 @@ export function SkillsPage() {
         <div
           role="group"
           aria-label="Filter by module"
-          className="-mx-4 mt-3 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none]"
+          className="relative -mx-4 mt-3 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none]"
         >
           {FILTERS.map((f) => (
             <button

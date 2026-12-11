@@ -196,7 +196,7 @@ export function HistoryPage() {
                   className="transition-transform group-open:rotate-180"
                 />
               </summary>
-              <div className="mt-2 overflow-x-auto">
+              <div className="relative mt-2 overflow-x-auto">
                 <table className="w-full text-sm tabular-nums">
                   <caption className="sr-only">Weekly averages</caption>
                   <thead>

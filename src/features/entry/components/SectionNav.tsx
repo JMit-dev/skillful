@@ -10,7 +10,7 @@ export function SectionNav({ sections }: { sections: SectionLink[] }) {
       aria-label={`Sections, ${doneCount} of ${sections.length} started`}
       className="sticky top-[calc(3.5rem+env(safe-area-inset-top))] z-10 -mx-4 mb-4 bg-ground/95 px-4 py-2 backdrop-blur-md"
     >
-      <ul className="-mx-4 flex gap-2 overflow-x-auto px-4 [scrollbar-width:none]">
+      <ul className="relative -mx-4 flex gap-2 overflow-x-auto px-4 [scrollbar-width:none]">
         {sections.map((s) => (
           <li key={s.id} className="shrink-0">
             <a

@@ -64,3 +64,16 @@ test('keeps working offline once installed', async ({
   ).toBeVisible();
   await context.setOffline(false);
 });
+
+test('never scrolls sideways on any screen', async ({ fresh: page }) => {
+  for (const route of [...ROUTES, '/day/2026-12-08']) {
+    await page.goto(route);
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+    const overflow = await page.evaluate(
+      () =>
+        document.documentElement.scrollWidth -
+        document.documentElement.clientWidth,
+    );
+    expect(overflow, `sideways scroll on ${route}`).toBeLessThanOrEqual(0);
+  }
+});
