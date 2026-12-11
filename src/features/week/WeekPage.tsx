@@ -92,19 +92,20 @@ export function WeekPage({ renderActions }: WeekPageProps) {
       </header>
 
       <div className="space-y-4">
-        <Card>
+        <Card className="px-2 sm:px-5">
           <WeekGrid
             week={week}
             fields={fields}
             onEdit={(field, day) => setEditing({ field, day })}
           />
-          <p className="mt-3 text-sm text-muted">
+          <p className="mt-3 px-2 text-sm text-muted sm:px-0">
             Ratings are 0 (not at all) to 5 (extremely strong). Skill use is 0
             to 7.
           </p>
         </Card>
 
         <Card
+          className="px-2 sm:px-5"
           title="Skills practiced"
           action={
             skills.length > 0 ? (

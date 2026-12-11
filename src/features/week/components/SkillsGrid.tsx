@@ -43,7 +43,7 @@ export function SkillsGrid({ week, skills, onToggle }: SkillsGridProps) {
                 <tr key={skill.id}>
                   <th
                     scope="row"
-                    className="pr-1 text-left text-sm leading-tight font-semibold break-words"
+                    className="pr-1 text-left text-xs leading-tight font-semibold hyphens-auto min-[360px]:text-sm"
                   >
                     <span className="mr-1 text-xs text-muted tabular-nums">
                       {skill.id}

@@ -9,7 +9,7 @@ export function GridHead({ start, label }: { start: string; label: string }) {
       <tr>
         <th
           scope="col"
-          className="w-[34%] pb-2 text-left text-sm font-bold text-muted"
+          className="w-[28%] pb-2 text-left text-sm font-bold text-muted sm:w-[30%]"
         >
           {label}
         </th>

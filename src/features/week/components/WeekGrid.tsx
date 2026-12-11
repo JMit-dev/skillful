@@ -69,7 +69,7 @@ export function WeekGrid({ week, fields, onEdit }: WeekGridProps) {
                   <tr key={field.id}>
                     <th
                       scope="row"
-                      className="pr-1 text-left text-sm leading-tight font-semibold break-words"
+                      className="pr-1 text-left text-xs leading-tight font-semibold hyphens-auto min-[360px]:text-sm"
                     >
                       {label}
                     </th>
@@ -85,9 +85,9 @@ export function WeekGrid({ week, fields, onEdit }: WeekGridProps) {
                             aria-label={`${label}, ${DAY_NAMES[day].long}: ${text.spoken}. Edit`}
                             style={cellStyle(field, value)}
                             className={cn(
-                              'grid h-11 w-full place-items-center rounded-lg bg-sunken text-sm font-extrabold tabular-nums transition-[filter] duration-150 hover:brightness-95',
+                              'grid h-11 w-full min-w-6 place-items-center rounded-lg bg-sunken text-sm font-extrabold tabular-nums transition-[filter] duration-150 hover:brightness-95',
                               field.kind === 'time' &&
-                                'text-[0.68rem] leading-none font-bold',
+                                'text-[0.6rem] leading-none font-bold tracking-tight min-[360px]:text-[0.68rem]',
                             )}
                           >
                             {field.kind === 'check' && value ? (

@@ -45,7 +45,7 @@ export function SkillChips({ skills, selected, onToggle }: SkillChipsProps) {
                     <span
                       className={cn(
                         'text-xs font-bold tabular-nums',
-                        on ? 'text-accent-ink/80' : 'text-muted',
+                        on ? 'text-accent-ink' : 'text-muted',
                       )}
                     >
                       {skill.id}

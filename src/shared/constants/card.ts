@@ -148,35 +148,35 @@ export const FIELDS: readonly FieldDef[] = [
   {
     id: 'drugUrge',
     label: 'Urge to use alcohol or drugs',
-    short: 'Alcohol/drug urge',
+    short: 'Urge',
     group: 'drugs',
     kind: 'rating5',
   },
   {
     id: 'drugAmount',
     label: 'Amount and type',
-    short: 'Amount/type',
+    short: 'Amount',
     group: 'drugs',
     kind: 'text',
   },
   {
     id: 'meds',
     label: 'Took medications as prescribed?',
-    short: 'Meds as prescribed',
+    short: 'As prescribed',
     group: 'meds',
     kind: 'meds',
   },
   {
     id: 'sleptAt',
     label: 'Went to sleep',
-    short: 'Went to sleep',
+    short: 'Asleep',
     group: 'sleep',
     kind: 'time',
   },
   {
     id: 'wokeAt',
     label: 'Woke up',
-    short: 'Woke up',
+    short: 'Awake',
     group: 'sleep',
     kind: 'time',
   },
@@ -230,7 +230,13 @@ export const FIELDS: readonly FieldDef[] = [
     group: 'skills',
     kind: 'rating7',
   },
-  { id: 'reviewed', label: 'R ✔', short: 'R', group: 'skills', kind: 'check' },
+  {
+    id: 'reviewed',
+    label: 'R column',
+    short: 'R',
+    group: 'skills',
+    kind: 'check',
+  },
 ];
 
 export const FIELD_GROUP_LABELS: Record<FieldGroup, string> = {

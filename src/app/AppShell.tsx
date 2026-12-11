@@ -45,7 +45,7 @@ export function AppShell() {
         <div className="mx-auto flex h-14 max-w-2xl items-center gap-2 px-4">
           <Link
             to="/"
-            className="mr-auto text-xl font-black tracking-tight"
+            className="mr-auto inline-flex min-h-11 items-center text-xl font-black tracking-tight"
             translate="no"
           >
             Skillful

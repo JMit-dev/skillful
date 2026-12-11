@@ -37,10 +37,10 @@ export function RatingPills({
   return (
     <ChoiceGroup
       legend={
-        <span className="flex items-baseline justify-between gap-3">
+        <span className="flex flex-wrap items-baseline justify-between gap-x-3">
           <span>{label}</span>
           <span
-            className="shrink-0 text-right text-sm font-semibold text-accent-text"
+            className="min-w-0 text-right text-sm font-semibold text-accent-text"
             aria-live="polite"
           >
             {meaning ?? ''}
@@ -50,6 +50,7 @@ export function RatingPills({
       aside={hint}
       hideLegend={hideLabel}
       choices={scale === 7 ? CHOICES_7 : CHOICES_5}
+      columns={scale === 7 ? 4 : 6}
       value={value}
       onChange={onChange}
     />

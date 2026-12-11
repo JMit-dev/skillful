@@ -69,6 +69,8 @@ const PRINT_HEADS: Record<string, string> = {
   drugUrge: 'Urge',
   drugAmount: 'Amount / type',
   meds: 'Taken as prescribed?',
+  sleptAt: 'Went to sleep',
+  wokeAt: 'Woke up',
   skillUse: 'Skill use (0–7)',
   reviewed: 'R',
 };
@@ -113,179 +115,190 @@ export function PrintPage() {
         </p>
       </div>
 
-      <article className="print-card mx-auto max-w-5xl px-4 pb-8 text-[11px] leading-tight print:max-w-none print:p-0">
-        <table className="w-full border-collapse">
-          <tbody>
-            <tr>
-              <td className={`${cell} w-[22%] text-center font-bold`}>
-                Dialectical Behavior Therapy Diary Card
-              </td>
-              <td className={`${cell} w-[30%]`}>
-                <strong>Name:</strong> {settings.name}
-              </td>
-              <td className={`${cell} w-[18%]`}>
-                <strong>Date started:</strong> {formatDate(start, true)}
-              </td>
-              <td className={cell}>
-                <strong>How often did you fill this out?</strong>{' '}
-                {FREQUENCIES.map((f) => (
-                  <span key={f} className="ml-2 whitespace-nowrap">
-                    {f} [{frequency === f ? '✔' : ' '}]
-                  </span>
-                ))}
-              </td>
-            </tr>
-          </tbody>
-        </table>
+      <div
+        className="relative overflow-x-auto print:overflow-visible"
+        tabIndex={0}
+        role="region"
+        aria-label="Printable diary card"
+      >
+        <article className="print-card mx-auto max-w-5xl min-w-[900px] px-4 pb-8 text-[11px] leading-tight print:max-w-none print:min-w-0 print:p-0">
+          <table className="w-full border-collapse">
+            <tbody>
+              <tr>
+                <td className={`${cell} w-[22%] text-center font-bold`}>
+                  Dialectical Behavior Therapy Diary Card
+                </td>
+                <td className={`${cell} w-[30%]`}>
+                  <strong>Name:</strong> {settings.name}
+                </td>
+                <td className={`${cell} w-[18%]`}>
+                  <strong>Date started:</strong> {formatDate(start, true)}
+                </td>
+                <td className={cell}>
+                  <strong>How often did you fill this out?</strong>{' '}
+                  {FREQUENCIES.map((f) => (
+                    <span key={f} className="ml-2 whitespace-nowrap">
+                      {f} [{frequency === f ? '✔' : ' '}]
+                    </span>
+                  ))}
+                </td>
+              </tr>
+            </tbody>
+          </table>
 
-        <table className="mt-2 w-full table-fixed border-collapse text-center">
-          <thead>
-            <tr>
-              <th className={cell} rowSpan={2}>
-                Day
-              </th>
-              {GROUPS.map((g) => (
-                <th key={g.title} className={cell} colSpan={g.ids.length}>
-                  {g.title}
+          <table className="mt-2 w-full table-fixed border-collapse text-center">
+            <thead>
+              <tr>
+                <th className={cell} rowSpan={2}>
+                  Day
                 </th>
-              ))}
-            </tr>
-            <tr>
-              {GROUPS.flatMap((g) =>
-                g.ids.map((id) => {
-                  const f = byId.get(id)!;
-                  const label = f.custom
-                    ? week.labels[f.custom] || ''
-                    : (PRINT_HEADS[id] ?? fieldShort(f, week.labels));
-                  return (
-                    <th key={id} className={`${cell} font-semibold`}>
-                      {label}
-                    </th>
-                  );
-                }),
-              )}
-            </tr>
-          </thead>
-          <tbody>
-            {DAY_KEYS.map((day) => (
-              <tr key={day}>
-                <th className={`${cell} text-left`}>{DAY_NAMES[day].short}</th>
+                {GROUPS.map((g) => (
+                  <th key={g.title} className={cell} colSpan={g.ids.length}>
+                    {g.title}
+                  </th>
+                ))}
+              </tr>
+              <tr>
                 {GROUPS.flatMap((g) =>
-                  g.ids.map((id) => (
-                    <td key={id} className={`${cell} h-6 break-words`}>
-                      {printValue(byId.get(id)!, week.days[day])}
-                    </td>
-                  )),
+                  g.ids.map((id) => {
+                    const f = byId.get(id)!;
+                    const label = f.custom
+                      ? week.labels[f.custom] || ''
+                      : (PRINT_HEADS[id] ?? fieldShort(f, week.labels));
+                    return (
+                      <th key={id} className={`${cell} font-semibold`}>
+                        {label}
+                      </th>
+                    );
+                  }),
                 )}
               </tr>
-            ))}
-          </tbody>
-        </table>
-
-        <div className="mt-2 grid grid-cols-3 gap-2">
-          <div className={cell}>
-            <strong>Used skills (0–7):</strong>
-            <ol start={0} className="list-none">
-              {SKILL_USE_7.map((s, n) => (
-                <li key={s}>
-                  {n} = {s}
-                </li>
-              ))}
-            </ol>
-          </div>
-          <div className={cell}>
-            <strong>Rating scale for emotions and urges:</strong>
-            <ol className="list-none">
-              {RATING_5.map((s, n) => (
-                <li key={s}>
-                  {n} = {s}
-                </li>
-              ))}
-            </ol>
-          </div>
-          <div className={cell}>
-            <strong>Belief I can change or regulate my:</strong>
-            <p className="mt-1">
-              Emotions {score(w.beliefEmotions)} · Thoughts{' '}
-              {score(w.beliefThoughts)} · Actions {score(w.beliefActions)}
-            </p>
-            <p className="mt-2">
-              <strong>Urge to quit therapy:</strong> {score(w.urgeQuit)}
-            </p>
-          </div>
-        </div>
-
-        <p className="mt-2 font-bold">Skills practiced each day</p>
-        <div className="grid grid-cols-2 gap-2">
-          {[MODULES.slice(0, 2), MODULES.slice(2)].map((mods) => (
-            <table
-              key={mods.join()}
-              className="w-full table-fixed border-collapse"
-            >
-              <tbody>
-                {mods.map((m) =>
-                  SKILLS.filter((s) => s.module === m).map((s, i) => (
-                    <tr key={s.id}>
-                      {i === 0 ? (
-                        <th
-                          className={`${cell} w-5 [writing-mode:vertical-rl] rotate-180 text-[9px]`}
-                          rowSpan={SKILLS.filter((x) => x.module === m).length}
-                        >
-                          {MODULE_NAMES[m]}
-                        </th>
-                      ) : null}
-                      <td className={`${cell} w-[46%]`}>
-                        {s.id}. {s.name}
-                        {s.hint ? ` (${s.hint})` : ''}
+            </thead>
+            <tbody>
+              {DAY_KEYS.map((day) => (
+                <tr key={day}>
+                  <th className={`${cell} text-left`}>
+                    {DAY_NAMES[day].short}
+                  </th>
+                  {GROUPS.flatMap((g) =>
+                    g.ids.map((id) => (
+                      <td key={id} className={`${cell} h-6 break-words`}>
+                        {printValue(byId.get(id)!, week.days[day])}
                       </td>
-                      {DAY_KEYS.map((d) => {
-                        const used = week.days[d]?.skills?.includes(s.id);
-                        return (
-                          <td
-                            key={d}
-                            className={`${cell} text-center ${used ? 'font-bold' : 'text-black/45'}`}
-                          >
-                            {used ? (
-                              <span className="inline-block rounded-full border-[1.5px] border-black px-1">
-                                {DAY_NAMES[d].short}
-                                <span className="sr-only"> (practiced)</span>
-                              </span>
-                            ) : (
-                              DAY_NAMES[d].short
-                            )}
-                          </td>
-                        );
-                      })}
-                    </tr>
-                  )),
-                )}
-              </tbody>
-            </table>
-          ))}
-        </div>
+                    )),
+                  )}
+                </tr>
+              ))}
+            </tbody>
+          </table>
 
-        <table className="mt-2 w-full table-fixed border-collapse">
-          <tbody>
-            <tr>
-              <td className={`${cell} w-1/2`}>
-                <strong>Behavior to increase:</strong> {w.increase}
-              </td>
-              <td className={cell} rowSpan={2}>
-                <strong>Homework:</strong> {w.homework}
-              </td>
-            </tr>
-            <tr>
-              <td className={cell}>
-                <strong>Behavior to decrease:</strong> {w.decrease}
-              </td>
-            </tr>
-          </tbody>
-        </table>
-        <p className="mt-1 text-[9px] text-black/60">
-          Week of {formatWeekRange(start)} · Circled days are the days each
-          skill was practiced.
-        </p>
-      </article>
+          <div className="mt-2 grid grid-cols-3 gap-2">
+            <div className={cell}>
+              <strong>Used skills (0–7):</strong>
+              <ol start={0} className="list-none">
+                {SKILL_USE_7.map((s, n) => (
+                  <li key={s}>
+                    {n} = {s}
+                  </li>
+                ))}
+              </ol>
+            </div>
+            <div className={cell}>
+              <strong>Rating scale for emotions and urges:</strong>
+              <ol className="list-none">
+                {RATING_5.map((s, n) => (
+                  <li key={s}>
+                    {n} = {s}
+                  </li>
+                ))}
+              </ol>
+            </div>
+            <div className={cell}>
+              <strong>Belief I can change or regulate my:</strong>
+              <p className="mt-1">
+                Emotions {score(w.beliefEmotions)} · Thoughts{' '}
+                {score(w.beliefThoughts)} · Actions {score(w.beliefActions)}
+              </p>
+              <p className="mt-2">
+                <strong>Urge to quit therapy:</strong> {score(w.urgeQuit)}
+              </p>
+            </div>
+          </div>
+
+          <p className="mt-2 font-bold">Skills practiced each day</p>
+          <div className="grid grid-cols-2 gap-2">
+            {[MODULES.slice(0, 2), MODULES.slice(2)].map((mods) => (
+              <table
+                key={mods.join()}
+                className="w-full table-fixed border-collapse"
+              >
+                <tbody>
+                  {mods.map((m) =>
+                    SKILLS.filter((s) => s.module === m).map((s, i) => (
+                      <tr key={s.id}>
+                        {i === 0 ? (
+                          <th
+                            className={`${cell} w-5 [writing-mode:vertical-rl] rotate-180 text-[9px]`}
+                            rowSpan={
+                              SKILLS.filter((x) => x.module === m).length
+                            }
+                          >
+                            {MODULE_NAMES[m]}
+                          </th>
+                        ) : null}
+                        <td className={`${cell} w-[46%]`}>
+                          {s.id}. {s.name}
+                          {s.hint ? ` (${s.hint})` : ''}
+                        </td>
+                        {DAY_KEYS.map((d) => {
+                          const used = week.days[d]?.skills?.includes(s.id);
+                          return (
+                            <td
+                              key={d}
+                              className={`${cell} text-center ${used ? 'font-bold' : 'text-black/60'}`}
+                            >
+                              {used ? (
+                                <span className="inline-block rounded-full border-[1.5px] border-black px-1">
+                                  {DAY_NAMES[d].short}
+                                  <span className="sr-only"> (practiced)</span>
+                                </span>
+                              ) : (
+                                DAY_NAMES[d].short
+                              )}
+                            </td>
+                          );
+                        })}
+                      </tr>
+                    )),
+                  )}
+                </tbody>
+              </table>
+            ))}
+          </div>
+
+          <table className="mt-2 w-full table-fixed border-collapse">
+            <tbody>
+              <tr>
+                <td className={`${cell} w-1/2`}>
+                  <strong>Behavior to increase:</strong> {w.increase}
+                </td>
+                <td className={cell} rowSpan={2}>
+                  <strong>Homework:</strong> {w.homework}
+                </td>
+              </tr>
+              <tr>
+                <td className={cell}>
+                  <strong>Behavior to decrease:</strong> {w.decrease}
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <p className="mt-1 text-[9px] text-black/60">
+            Week of {formatWeekRange(start)} · Circled days are the days each
+            skill was practiced.
+          </p>
+        </article>
+      </div>
     </div>
   );
 }
