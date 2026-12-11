@@ -48,7 +48,30 @@ A pre-commit hook (Husky + lint-staged) lints and formats staged files, typechec
 
 ## Deploying
 
-`npm run build` produces a static site in `dist/` that any static host can serve. The app uses client-side routes such as `/week/2026-12-07`, so configure the host to serve `index.html` for unknown paths (Netlify, Vercel and Cloudflare Pages all do this with a one-line SPA rewrite). Once loaded, the service worker handles navigation offline.
+`npm run build` produces a static site in `dist/` that any static host can serve.
+
+### GitHub Pages
+
+The workflow in `.github/workflows/deploy.yml` lints, tests, builds and publishes the site on every push to `master`.
+
+1. Push the repo to GitHub.
+2. In the repo, open **Settings → Pages** and set **Source** to **GitHub Actions**.
+3. Push to `master` (or run the workflow from the **Actions** tab).
+
+The site goes live at `https://<user>.github.io/<repo>/`. The workflow sets `BASE_PATH` to `/<repo>/` so every link, the service worker and the install manifest work under that path. Pages has no rewrite rules, so the workflow also copies `index.html` to `404.html`; links straight to a page like `/week/2026-12-07` still open the app.
+
+To check a Pages build locally:
+
+```bash
+BASE_PATH=/skillful/ npm run build
+npx vite preview --base /skillful/
+```
+
+On Windows Git Bash, prefix both commands with `MSYS_NO_PATHCONV=1` so the path isn't rewritten.
+
+### Other hosts
+
+On Netlify, Vercel or Cloudflare Pages, build with the default base and add a one-line SPA rewrite so every path serves `index.html`. Once loaded, the service worker handles navigation offline.
 
 ## Project structure
 
