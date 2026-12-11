@@ -34,7 +34,14 @@ export function useDebouncedCallback<A extends unknown[]>(
     return { run, flush };
   }, [delay]);
 
-  useEffect(() => api.flush, [api]);
+  // Save pending text when leaving the screen or closing the app.
+  useEffect(() => {
+    window.addEventListener('pagehide', api.flush);
+    return () => {
+      window.removeEventListener('pagehide', api.flush);
+      api.flush();
+    };
+  }, [api]);
 
   return api;
 }

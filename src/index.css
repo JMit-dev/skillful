@@ -98,6 +98,9 @@
 
 @layer base {
   html {
+    /* Keep focused fields clear of the sticky header and bottom tab bar. */
+    scroll-padding-top: 5rem;
+    scroll-padding-bottom: 6rem;
     background: var(--ground);
     color: var(--ink);
     -webkit-tap-highlight-color: transparent;
