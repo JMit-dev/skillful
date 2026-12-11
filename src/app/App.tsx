@@ -1,6 +1,11 @@
 import { RouterProvider } from 'react-router';
+import { LockGate } from '@/features/lock';
 import { router } from './router';
 
 export function App() {
-  return <RouterProvider router={router} />;
+  return (
+    <LockGate>
+      <RouterProvider router={router} />
+    </LockGate>
+  );
 }

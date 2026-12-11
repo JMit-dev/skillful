@@ -84,7 +84,7 @@ export function LineChart({ title, points, max, meanings }: LineChartProps) {
         <div
           tabIndex={0}
           role="group"
-          aria-label={`${title}, ${recorded} days recorded. Use left and right arrow keys to read each day.`}
+          aria-label={`${title}, ${recorded} ${recorded === 1 ? 'day' : 'days'} recorded. Use left and right arrow keys to read each day.`}
           aria-describedby={tipId}
           onPointerMove={pick}
           onPointerDown={pick}

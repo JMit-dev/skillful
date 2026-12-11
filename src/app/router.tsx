@@ -5,6 +5,7 @@ import { HistoryPage } from '@/features/history';
 import { SkillsPage } from '@/features/skills';
 import { AppShell } from './AppShell';
 import { NotFound } from './NotFound';
+import { SettingsRoute } from './SettingsRoute';
 import { WeekRoute } from './WeekRoute';
 
 export const routes: RouteObject[] = [
@@ -18,6 +19,7 @@ export const routes: RouteObject[] = [
       { path: 'week/:start', Component: WeekRoute },
       { path: 'skills', Component: SkillsPage },
       { path: 'history', Component: HistoryPage },
+      { path: 'settings', Component: SettingsRoute },
       { path: '*', Component: NotFound },
     ],
   },

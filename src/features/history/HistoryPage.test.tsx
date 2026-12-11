@@ -35,7 +35,7 @@ describe('HistoryPage', () => {
     });
     renderHistory();
     expect(
-      screen.getByRole('group', { name: /^Sadness, 1 days recorded/ }),
+      screen.getByRole('group', { name: /^Sadness, 1 day recorded/ }),
     ).toBeInTheDocument();
     expect(screen.getByText('Past weeks')).toBeInTheDocument();
     await userEvent
