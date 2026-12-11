@@ -1,17 +1,19 @@
 import { createBrowserRouter, type RouteObject } from 'react-router';
+import { PrintPage } from '@/features/backup';
 import { EntryPage } from '@/features/entry';
-import { WeekPage } from '@/features/week';
 import { AppShell } from './AppShell';
 import { NotFound } from './NotFound';
+import { WeekRoute } from './WeekRoute';
 
 export const routes: RouteObject[] = [
+  { path: 'print/:start', Component: PrintPage },
   {
     Component: AppShell,
     children: [
       { index: true, Component: EntryPage },
       { path: 'day/:date', Component: EntryPage },
-      { path: 'week', Component: WeekPage },
-      { path: 'week/:start', Component: WeekPage },
+      { path: 'week', Component: WeekRoute },
+      { path: 'week/:start', Component: WeekRoute },
       { path: '*', Component: NotFound },
     ],
   },

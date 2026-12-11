@@ -149,3 +149,17 @@
     scroll-behavior: auto !important;
   }
 }
+
+@media print {
+  @page {
+    size: landscape;
+    margin: 8mm;
+  }
+  html,
+  body {
+    background: #fff !important;
+  }
+  .print-card {
+    font-size: 8.5px;
+  }
+}
